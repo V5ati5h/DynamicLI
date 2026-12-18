@@ -1,0 +1,61 @@
+name: Build & Release
+
+on:
+  push:
+    branches: [main]
+    tags:
+      - 'v*'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build & Release AIX
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Install Rush
+        uses: shreyashsaitwal/rush-cli@v2
+
+      - name: Build extension
+        run: rush build --optimize
+
+      - name: Upload AIX artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dynamicli-extension
+          path: out/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Publish GitHub Release
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(sed -n "s/^version: *['\"]\\([^'\"]*\\)['\"].*/\\1/p" rush.yml | head -n1)
+          if [ -z "$version" ]; then
+            echo "::error::Could not determine version from rush.yml"
+            exit 1
+          fi
+          tag="v$version"
+          echo "Target release tag: $tag"
+
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag exists. Uploading AIX..."
+            gh release upload "$tag" out/*.aix --clobber
+          else
+            echo "Release $tag does not exist. Creating release..."
+            gh release create "$tag" out/*.aix --title "v$version" --generate-notes
+          fi

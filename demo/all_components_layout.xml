@@ -1,0 +1,250 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/allHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="All Supported Components"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1A1C1E"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Native Android Widgets -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Native Android Widgets"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#1A73E8"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/allEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Native EditText"
+            android:padding="10dp"
+            android:background="#FFFFFF"
+            android:borderColor="#DADCE0"
+            android:borderWidth="1dp"
+            app:cornerRadius="8dp"
+            android:layout_marginBottom="10dp" />
+
+        <CheckBox
+            android:id="@+id/allCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Native CheckBox"
+            android:checked="true"
+            android:layout_marginBottom="6dp" />
+
+        <Switch
+            android:id="@+id/allSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Native Switch"
+            android:layout_marginBottom="6dp" />
+
+        <ToggleButton
+            android:id="@+id/allToggle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Toggle"
+            android:layout_marginBottom="10dp" />
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+            <RadioButton
+                android:id="@+id/radioA"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Option A"
+                android:checked="true"
+                android:layout_marginRight="16dp" />
+            <RadioButton
+                android:id="@+id/radioB"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Option B" />
+        </RadioGroup>
+
+        <ProgressBar
+            android:id="@+id/allProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            android:layout_marginBottom="10dp" />
+
+        <SeekBar
+            android:id="@+id/allSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="65"
+            android:layout_marginBottom="10dp" />
+
+        <RatingBar
+            android:id="@+id/allRatingBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:numStars="5"
+            android:rating="4"
+            android:stepSize="0.5"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/allNativeBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Native Button"
+            android:textColor="#FFFFFF"
+            android:background="#1A73E8"
+            app:cornerRadius="8dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Material Components -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Material &amp; AndroidX Components"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#6200EE"
+            android:layout_marginBottom="8dp" />
+
+        <MaterialCardView
+            android:id="@+id/allMaterialCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:strokeColor="#E0E0E0"
+            app:strokeWidth="1dp"
+            app:contentPadding="14dp"
+            android:layout_marginBottom="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <MaterialTextView
+                    android:id="@+id/allMatText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MaterialTextView inside MaterialCardView"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A1C1E"
+                    android:layout_marginBottom="8dp" />
+
+                <TextInputLayout
+                    android:id="@+id/allInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Material TextInputLayout"
+                    android:layout_marginBottom="8dp">
+
+                    <TextInputEditText
+                        android:id="@+id/allMatEdit"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content" />
+                </TextInputLayout>
+
+                <MaterialCheckBox
+                    android:id="@+id/allMatCheck"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MaterialCheckBox"
+                    android:checked="true"
+                    android:layout_marginBottom="6dp" />
+
+                <SwitchMaterial
+                    android:id="@+id/allMatSwitch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="SwitchMaterial"
+                    android:layout_marginBottom="8dp" />
+
+                <ChipGroup
+                    android:id="@+id/allChipGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="10dp">
+
+                    <Chip
+                        android:id="@+id/allChip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Design"
+                        android:layout_marginRight="8dp" />
+
+                    <Chip
+                        android:id="@+id/allChip2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Material 3"
+                        android:layout_marginRight="8dp" />
+
+                    <Chip
+                        android:id="@+id/allChip3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Android" />
+                </ChipGroup>
+
+                <LinearProgressIndicator
+                    android:id="@+id/allLinearProgress"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:indeterminate="true"
+                    android:layout_marginBottom="10dp" />
+
+                <Slider
+                    android:id="@+id/allSlider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:valueFrom="0"
+                    app:valueTo="100"
+                    app:value="50"
+                    app:stepSize="10"
+                    android:layout_marginBottom="10dp" />
+
+                <MaterialButton
+                    android:id="@+id/allMatBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="MaterialButton"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#6200EE"
+                    app:cornerRadius="10dp"
+                    android:layout_marginBottom="10dp" />
+
+                <ExtendedFloatingActionButton
+                    android:id="@+id/allExtFab"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+ Extended FAB"
+                    android:layout_gravity="center_horizontal" />
+            </LinearLayout>
+        </MaterialCardView>
+    </LinearLayout>
+</ScrollView>

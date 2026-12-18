@@ -1,0 +1,17 @@
+# Version name of the extension
+version: '1.0.0'
+
+# Minimum Android SDK level supported by the extension
+min_sdk: 21
+
+# Homepage / repository URL
+homepage: https://github.com/V5ati5h/DynamicLI
+
+# License file
+license: LICENSE
+
+# External libraries (AndroidX 1.0.0 matches MIT App Inventor's appcompat:1.0.0)
+dependencies:
+- androidx.cardview:cardview:1.0.0
+- androidx.recyclerview:recyclerview:1.0.0
+- com.google.android.material:material:1.0.0

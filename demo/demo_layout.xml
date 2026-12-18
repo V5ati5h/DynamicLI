@@ -1,0 +1,153 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Native Android Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+
+            <ImageView
+                android:id="@+id/demoLogo"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:scaleType="fitCenter"
+                android:layout_marginRight="12dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/titleText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="DynamicLI Demo (Native + Material)"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A1C1E"
+                    android:layout_marginBottom="2dp" />
+
+                <TextView
+                    android:id="@+id/subtitleText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Inflated dynamically from demo_layout.xml"
+                    android:textSize="12sp"
+                    android:textColor="#5F6368" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter your name"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="#FFFFFF"
+            android:borderColor="#DADCE0"
+            android:borderWidth="1dp"
+            app:cornerRadius="8dp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/agreeCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enable notifications (Native CheckBox)"
+            android:checked="true"
+            android:layout_marginBottom="10dp" />
+
+        <SeekBar
+            android:id="@+id/volumeSeek"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Material Components Section -->
+        <MaterialCardView
+            android:id="@+id/materialCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:strokeColor="#E0E0E0"
+            app:strokeWidth="1dp"
+            app:contentPadding="14dp"
+            android:layout_marginBottom="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <MaterialTextView
+                    android:id="@+id/materialTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Material Components Card"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#1A73E8"
+                    android:layout_marginBottom="8dp" />
+
+                <SwitchMaterial
+                    android:id="@+id/materialSwitch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Dark Preview Mode (SwitchMaterial)"
+                    android:checked="false"
+                    android:layout_marginBottom="8dp" />
+
+                <Slider
+                    android:id="@+id/materialSlider"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:valueFrom="0"
+                    app:valueTo="100"
+                    app:value="40"
+                    app:stepSize="5"
+                    android:layout_marginBottom="10dp" />
+
+                <MaterialButton
+                    android:id="@+id/materialBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Material Button Action"
+                    android:textColor="#FFFFFF"
+                    app:backgroundTint="#6200EE"
+                    app:cornerRadius="10dp" />
+
+            </LinearLayout>
+        </MaterialCardView>
+
+        <Button
+            android:id="@+id/submitBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit Form"
+            android:textColor="#FFFFFF"
+            android:background="#1A73E8"
+            app:cornerRadius="10dp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>
